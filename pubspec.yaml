@@ -1,0 +1,29 @@
+name: taller4_gestores_de_estado
+description: A To-Do app with local persistence and offline-first sync (skeleton)
+publish_to: 'none'
+version: 0.1.0
+environment:
+  sdk: '>=2.18.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  flutter_riverpod: ^2.0.0
+  sqflite: ^2.0.0+4
+  path_provider: ^2.0.11
+  connectivity_plus: ^7.0.0
+  dio: ^5.0.0
+  uuid: ^3.0.6
+  provider: ^6.0.5
+  http: ^0.13.6
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+# Run `flutter pub get` to fetch packages.
